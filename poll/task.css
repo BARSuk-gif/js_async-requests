@@ -1,0 +1,36 @@
+body {
+  font-family: Arial;
+  font-size: 14px;
+}
+
+.card {
+  width: 625px;
+}
+
+.poll__title {
+  margin-bottom: 20px;
+}
+
+.poll__answers {
+  display: none;
+  box-sizing: border-box;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.poll__answers_active {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.poll__answer {
+  border: 1px solid black;
+  border-radius: 5px;
+  background-color: transparent;
+  color: black;
+  padding: 8px 10px;
+  font-size: 12px;
+  font-family: Arial;
+}
